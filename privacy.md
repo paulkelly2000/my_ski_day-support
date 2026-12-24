@@ -1,12 +1,12 @@
-# SkiSpeed Privacy Policy
+# my_ski_day Privacy Policy
 
 **Effective Date: December 23, 2026**
 
-SkiSpeed respects your privacy. This policy explains what information SkiSpeed uses, how it is stored, and the choices available to you.
+my_ski_day respects your privacy. This policy explains what information my_ski_day uses, how it is stored, and the choices available to you.
 
 ## Information We Use
 
-SkiSpeed uses location information provided by your device to calculate and display skiing statistics, including:
+my_ski_day uses location information provided by your device to calculate and display skiing statistics, including:
 
 - Current and maximum speed
 - GPS coordinates
@@ -18,11 +18,11 @@ SkiSpeed uses location information provided by your device to calculate and disp
 
 ## Location and Background Tracking
 
-SkiSpeed uses your device's GPS to provide skiing statistics and audible speed announcements.
+my_ski_day uses your device's GPS to provide skiing statistics and audible speed announcements.
 
 Location information may also be used to identify nearby ski resorts and display your position on a map.
 
-When you start recording a ski session, SkiSpeed may continue accessing your location while your device is locked or the application is running in the background.
+When you start recording a ski session, my_ski_day may continue accessing your location while your device is locked or the application is running in the background.
 
 You can stop recording at any time using the application's tracking controls.
 
@@ -30,21 +30,21 @@ You can change or revoke location permissions through your device's Settings und
 
 ## Local Data Storage
 
-SkiSpeed stores your skiing history, recorded routes, performance statistics, and application preferences locally on your device.
+my_ski_day stores your skiing history, recorded routes, performance statistics, and application preferences locally on your device.
 
-SkiSpeed does not require a user account.
+my_ski_day does not require a user account.
 
-SkiSpeed does not operate a server to store your personal skiing history.
+my_ski_day does not operate a server to store your personal skiing history.
 
 Your device's backup settings may affect whether locally stored application data is included in device backups.
 
 ## Offline Maps
 
-SkiSpeed allows you to download map information for offline use. Downloaded map resources are stored on your device and can be removed through the application's offline map controls.
+my_ski_day allows you to download map information for offline use. Downloaded map resources are stored on your device and can be removed through the application's offline map controls.
 
 ## Third-Party Services
 
-SkiSpeed uses Mapbox to provide interactive maps, terrain visualization, and offline mapping functionality.
+my_ski_day uses Mapbox to provide interactive maps, terrain visualization, and offline mapping functionality.
 
 Mapbox may receive information associated with map requests, including network information, device information, and de-identified location and usage information.
 
@@ -52,11 +52,11 @@ Mapbox provides an option to disable telemetry through its map attribution contr
 
 For more information, please review the [Mapbox Privacy Policy](https://www.mapbox.com/legal/privacy).
 
-SkiSpeed also uses geographic data from OpenStreetMap contributors.
+my_ski_day also uses geographic data from OpenStreetMap contributors.
 
 ## Advertising and Sale of Information
 
-SkiSpeed does not sell your personal information or use your skiing history for targeted advertising.
+my_ski_day does not sell your personal information or use your skiing history for targeted advertising.
 
 ## Data Retention and Deletion
 
@@ -68,7 +68,7 @@ Third-party service providers may retain information according to their respecti
 
 ## Data Security
 
-SkiSpeed relies on the security and data protection features provided by Apple's iOS operating system for locally stored application data.
+my_ski_day relies on the security and data protection features provided by Apple's iOS operating system for locally stored application data.
 
 ## Changes to This Policy
 
