@@ -64,6 +64,8 @@ Skiing history and application preferences remain stored locally on your device 
 
 You can remove locally stored my_ski_day application data by deleting the application from your device. Previously created device backups may retain copies according to your backup settings.
 
+To permanently delete your ski history, GPS tracks, and statistics, go to Settings → Privacy & About → Delete Ski History. Your preferences and offline maps will be preserved.
+
 Third-party service providers may retain information according to their respective privacy policies.
 
 ## Data Security
