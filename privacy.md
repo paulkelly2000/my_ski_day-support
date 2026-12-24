@@ -26,7 +26,7 @@ When you start recording a ski session, my_ski_day may continue accessing your l
 
 You can stop recording at any time using the application's tracking controls.
 
-You can change or revoke location permissions through your device's Settings under Privacy & Security → Location Services → SkiSpeed.
+You can change or revoke location permissions through your device's Settings under Privacy & Security → Location Services → my_ski_day.
 
 ## Local Data Storage
 
@@ -62,7 +62,7 @@ my_ski_day does not sell your personal information or use your skiing history fo
 
 Skiing history and application preferences remain stored locally on your device until removed.
 
-You can remove locally stored SkiSpeed application data by deleting the application from your device. Previously created device backups may retain copies according to your backup settings.
+You can remove locally stored my_ski_day application data by deleting the application from your device. Previously created device backups may retain copies according to your backup settings.
 
 Third-party service providers may retain information according to their respective privacy policies.
 
