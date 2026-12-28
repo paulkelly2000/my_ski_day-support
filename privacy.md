@@ -40,17 +40,11 @@ Your device's backup settings may affect whether locally stored application data
 
 ## GPS Recording Export and Sharing
 
-In **Results**, you can choose **Export GPS Recording** to save or share a JSON file. The file includes all real GPS points recorded on the selected day, across all sessions. It excludes simulated sessions.
+In **Results**, select a ski day and tap **Export GPS Recording**. Choose **Share JSON File** to save or share the GPS points recorded across all sessions that day.
 
 Each point includes precise coordinates, timestamps and accuracy information. It may also include altitude, speed and direction of travel. A recording can reveal where you were and when, even without your name. Share it only with people and services you trust.
 
 You choose where to save the file or whom to share it with using the iOS share sheet. Exporting a recording does not automatically send it to the developer. Apps and services you choose may keep copies under their own privacy policies.
-
-## Importing and Replaying Recordings
-
-You can open a compatible GPS file in **Simulator** to replay a route or compare how the app detects runs and lifts. The app processes the recording on your device. Replay does not add the imported activity to your ski history or change your personal records.
-
-Choose **Clear Recording** to remove the loaded recording from the replay screen. The original file stays where you saved it.
 
 ## Support Requests
 
@@ -82,7 +76,7 @@ Skiing history and application preferences remain stored locally on your device 
 
 You can remove locally stored my_ski_day application data by deleting the application from your device. Previously created device backups may retain copies according to your backup settings.
 
-To erase recorded and simulated sessions, GPS tracks and statistics from the app, stop tracking and choose **Settings → Privacy & About → Delete Ski History**. This keeps your preferences and offline maps.
+To erase all ski sessions, GPS tracks and statistics from the app, stop tracking, choose **Settings → Privacy & About → Delete Ski History** and confirm. Your preferences and offline maps stay on your device.
 
 **Deleting ski history does not delete exported files or shared copies.** Remove files separately from Files, cloud storage, email or other services where you saved them. If you shared a recording, contact the recipient to request deletion of their copy.
 
