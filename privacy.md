@@ -1,6 +1,6 @@
 # my_ski_day Privacy Policy
 
-**Effective Date: December 23, 2026**
+**Effective Date: December 28, 2026**
 
 my_ski_day respects your privacy. This policy explains what information my_ski_day uses, how it is stored, and the choices available to you.
 
@@ -38,6 +38,24 @@ my_ski_day does not operate a server to store your personal skiing history.
 
 Your device's backup settings may affect whether locally stored application data is included in device backups.
 
+## GPS Recording Export and Sharing
+
+In **Results**, you can choose **Export GPS Recording** to save or share a JSON file. The file includes all real GPS points recorded on the selected day, across all sessions. It excludes simulated sessions.
+
+Each point includes precise coordinates, timestamps and accuracy information. It may also include altitude, speed and direction of travel. A recording can reveal where you were and when, even without your name. Share it only with people and services you trust.
+
+You choose where to save the file or whom to share it with using the iOS share sheet. Exporting a recording does not automatically send it to the developer. Apps and services you choose may keep copies under their own privacy policies.
+
+## Importing and Replaying Recordings
+
+You can open a compatible GPS file in **Simulator** to replay a route or compare how the app detects runs and lifts. The app processes the recording on your device. Replay does not add the imported activity to your ski history or change your personal records.
+
+Choose **Clear Recording** to remove the loaded recording from the replay screen. The original file stays where you saved it.
+
+## Support Requests
+
+If you email support, the developer receives your email address, message and any attachments you choose to send. These can include screenshots or GPS recordings. The developer uses this information to respond to your request and investigate issues. You can ask the developer to delete your support correspondence and attachments using the contact address below.
+
 ## Offline Maps
 
 my_ski_day allows you to download map information for offline use. Downloaded map resources are stored on your device and can be removed through the application's offline map controls.
@@ -64,7 +82,9 @@ Skiing history and application preferences remain stored locally on your device 
 
 You can remove locally stored my_ski_day application data by deleting the application from your device. Previously created device backups may retain copies according to your backup settings.
 
-To permanently delete your ski history, GPS tracks, and statistics, go to Settings → Privacy & About → Delete Ski History. Your preferences and offline maps will be preserved.
+To erase recorded and simulated sessions, GPS tracks and statistics from the app, stop tracking and choose **Settings → Privacy & About → Delete Ski History**. This keeps your preferences and offline maps.
+
+**Deleting ski history does not delete exported files or shared copies.** Remove files separately from Files, cloud storage, email or other services where you saved them. If you shared a recording, contact the recipient to request deletion of their copy.
 
 Third-party service providers may retain information according to their respective privacy policies.
 
@@ -82,4 +102,4 @@ If you have questions about this privacy policy or would like to request assista
 
 **Developer:** Paul Kelly
 
-**Email:** kelly.paul@gmail.com
+**Email:** [kelly.paul@gmail.com](mailto:kelly.paul@gmail.com)
