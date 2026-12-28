@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>my_ski_day Support | Ski tracking for iPhone</title>
+<meta name="description" content="Get started with my_ski_day on iPhone. Find answers about GPS, ski runs, offline maps, audio and saved history, or contact Paul Kelly.">
+<link rel="icon" href="app-icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><nav class="wrap" aria-label="Main">
+<a class="brand" href="./"><img src="app-icon.png" alt="" width="42" height="42">my_ski_day</a>
+<a href="#start">Get started</a><a href="#faq">FAQs</a><a href="privacy.html">Privacy</a><a class="contact" href="#contact">Contact support</a>
+</nav></header>
+<main id="main">
+<section class="hero"><div class="wrap">
+<p class="eyebrow">my_ski_day &nbsp; / &nbsp; iPhone support</p>
+<h1>How can we help?</h1>
+<p>Track your runs, explore the mountain and review your ski day.</p>
+<form hidden role="search" action="#faq">
+<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+<input type="search" id="search" aria-label="Search frequently asked questions" placeholder="Search GPS, maps, audio…" autocomplete="off">
+<button aria-label="Find answers">Search</button>
+</form>
+</div></section>
+<section id="start" class="wrap">
+<h2>Your first ski day</h2>
+<ol class="steps">
+<li><h3>Choose a resort</h3>Open <b>Map → Resorts</b> and select your mountain. Before you leave Wi-Fi, center the map on the resort and open <b>Settings → Offline maps</b> to download the area.</li>
+<li><h3>Start tracking</h3>On <b>Stats</b>, tap <b>Start Tracking</b>. If prompted, allow location access while using the app and turn on <b>Precise Location</b>. Wait for a green GPS dot before skiing.</li>
+<li><h3>Review your runs</h3>When you finish, tap <b>Stop Tracking</b>. Tap <b>Runs</b> on Stats to see each run in Results. Select a run to see its track on the map.</li>
+</ol>
+</section>
+<section id="faq" class="wrap">
+<div><p class="eyebrow">Help center</p><h2>Frequently asked questions</h2>
+<p id="count" role="status"></p><button hidden id="clear">Clear search</button></div>
+<div id="answers">
+<details><summary>What do the GPS and REC dots mean?</summary><p>Green means the estimated GPS accuracy is within 25 meters. Yellow means it’s between 25 and 50 meters. Red means there’s no recent, usable fix. The GPS indicator measures location accuracy, not cellular coverage.</p><p>REC blinks red during recording and stays red when stopped or paused. If Reduce Motion is enabled, the dot stays steady. Tap the dots to see your current status.</p></details>
+<details><summary>Why can’t I start tracking or get an accurate speed?</summary><p>On your iPhone, open <b>Settings → Privacy &amp; Security → Location Services</b>. Turn on Location Services, choose <b>my_ski_day</b>, select <b>While Using the App</b> and enable <b>Precise Location</b>. Return to Stats and start tracking.</p><p>Move outside with a clear view of the sky. Buildings, dense trees and steep terrain can weaken GPS reception and affect speed readings.</p></details>
+<details><summary>Can I lock my phone? How do I save battery?</summary><p>Yes. Start tracking with the app open, confirm that recording has started, then lock your iPhone. Keep the app running in the background. Avoid leaving the map on screen, and tap Stop Tracking at the end of your day.</p></details>
+<details><summary>Can I use offline maps without cell service?</summary><p>GPS recording works without a cellular connection. For offline maps, center the map on your resort while online, then go to <b>Settings → Offline maps → Download this area</b>. Keep the app open until the download finishes.</p><p>The app saves one area at a time, roughly 10 km by 10 km. If the map looks blank, choose <b>Show saved area</b> and zoom out. Locations outside the saved area and closer zoom levels may need internet access.</p></details>
+<details><summary>Why is a run or chairlift missing?</summary><p>The app uses GPS movement, elevation changes and mapped lifts to distinguish downhill runs from lift rides. A sustained climb near a resort can appear as <b>Unmapped Lift</b>. Short climbs, stops or poor GPS reception can make detection less reliable.</p><p>Check the selected ski day in Results. For a missing resort, trail or lift, <a href="#contact">send a map correction</a> with its name, resort and location on the mountain.</p></details>
+<details><summary>How is vertical calculated?</summary><p>Vertical measures elevation gained on detected lift rides. The app uses the highest altitude reached above the starting altitude of each ride. It does not add every small GPS fluctuation. Switch between feet and meters in <b>Settings → Units</b>.</p></details>
+<details><summary>How do I hear audio announcements with music?</summary><p>Open <b>Settings → Announcements</b>, enable announcements and choose when to announce speed. Check the starting speed threshold and your units. You can also enable chairlift and trail announcements.</p><p>Music may briefly get quieter during speech. If you hear nothing, check media volume and the selected Bluetooth headphones or speaker while stopped.</p></details>
+<details><summary>How do I review an earlier ski day?</summary><p>Open <b>Results → Ski Day</b>, choose a highlighted date and tap <b>Show Runs on Map</b>. Open Stats to see that day’s totals. Tap <b>Show Today</b> on Stats or Map to return to the current day.</p></details>
+<details><summary>How do I export or replay a GPS recording?</summary><p>In Results, select a day with real skiing and tap <b>Export GPS Recording → Share JSON File</b>. The file includes precise locations and times for the whole selected day. Only share it with someone you trust.</p><p>To replay a file, stop tracking and open <b>Simulator → Mode → Recorded GPS Replay → Import GPS Recording</b>. Select the JSON file, then tap <b>Start Replay</b>.</p></details>
+<details><summary>How do I delete my ski history?</summary><p>Stop tracking, then choose <b>Settings → Privacy &amp; About → Delete Ski History</b> and confirm. This permanently removes recorded and simulated sessions, tracks and statistics. Your preferences and offline maps remain.</p><p>Delete exported files and shared copies separately. Read the <a href="privacy.html">privacy policy</a> for details.</p></details>
+</div>
+</section>
+<section class="wrap" id="contact"><div class="panel">
+<div><h2>Contact support</h2><p>Email Paul Kelly with your iPhone model, iOS version, app version and build, and what happened. Find your build in <b>Settings → Privacy &amp; About</b>. Include the resort name for map issues.</p>
+<p>GPS files and screenshots can reveal your location. You can ask for help without sending either.</p></div>
+<a class="cta" href="mailto:kelly.paul@gmail.com?subject=my_ski_day%20support">kelly.paul@gmail.com ↗</a></div>
+<p class="safety"><b>On the mountain</b> · Stop somewhere safe before using your phone. GPS readings and maps can be inaccurate. Follow resort signs, closures and ski patrol instructions.</p>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Paul Kelly <a href="privacy.html">Privacy policy</a><span>Maps by <a href="https://www.mapbox.com/">Mapbox</a> · Data © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a></span></div></footer>
+<script src="search.js"></script>
+</body>
+</html>

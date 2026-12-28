@@ -1,0 +1,6 @@
+title: my_ski_day
+defaults:
+  - scope:
+      path: "privacy.md"
+    values:
+      layout: default
